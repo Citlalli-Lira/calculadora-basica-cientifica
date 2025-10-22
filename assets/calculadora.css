@@ -1,0 +1,78 @@
+/* Reset mínimo para layout consistente */
+* { box-sizing: border-box; }
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f0f0f0;
+}
+
+/* Tarjeta centrada */
+.contenedor {
+  width: 340px;                 /* ancho similar al de tu screenshot */
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.12);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Título */
+h2 {
+  margin: 0 0 4px 0;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+/* Display */
+#display {
+  width: 100%;
+  height: 48px;
+  border: none;
+  border-radius: 10px;
+  background: #eaeaea;
+  padding: 10px 12px;
+  font-size: 20px;
+  text-align: right;
+  outline: none;
+}
+
+/* Teclado en cuadrícula 4xN */
+#teclado {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* Botones */
+button {
+  height: 52px;
+  border: none;
+  border-radius: 10px;
+  background: #dcdcdc;
+  font-size: 18px;
+  cursor: pointer;
+  transition: transform .05s ease, background .15s ease;
+}
+
+button:hover { background: #cfcfcf; }
+button:active { transform: translateY(1px); }
+
+/* Botón de modo */
+#modo {
+  margin-top: 4px;
+  width: 100%;
+  background: #444;
+  color: #fff;
+  font-weight: 600;
+}
+
+/* Opcional: resaltar operaciones y científicas */
+.btn-op { background: #e5e5e5; }
+.btn-sci { background: #efefef; font-size: 16px; }
+
